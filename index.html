@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reptix Venom &amp; Reptiles Global — Venom Research &amp; International Sourcing (USA HQ)</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-tint: #eef3f1;
+      --ink: #132226;
+      --ink-muted: #52666b;
+      --primary: #0f6b63;
+      --primary-dark: #0a4d47;
+      --primary-soft: rgba(15, 107, 99, 0.1);
+      --accent: #b45309;
+      --accent-soft: rgba(180, 83, 9, 0.1);
+      --border: #dce4e2;
+      --shadow: 0 10px 30px rgba(19, 34, 38, 0.06);
+      --radius: 14px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(var(--max), 92%);
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--ink);
+      color: #d9e5e2;
+      font-size: 0.82rem;
+      padding: 0.55rem 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .topbar strong {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(rgba(246, 244, 239, 0.88), rgba(246, 244, 239, 0.88)), url("images/header-bg.png") center/cover no-repeat;
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 1.25rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      font-weight: 800;
+    }
+
+    .brand span {
+      color: var(--primary);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.4rem;
+      font-size: 0.93rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      border: 1px solid rgba(15, 107, 99, 0.22);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      line-height: 1.13;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-copy p {
+      color: var(--ink-muted);
+      font-size: 1.05rem;
+      max-width: 60ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.3rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .hero-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-panel h2 {
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .metric {
+      background: var(--surface-tint);
+      padding: 1rem;
+      border-radius: 10px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--primary-dark);
+      line-height: 1.2;
+    }
+
+    .metric span {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    section {
+      padding: 4.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 2.25rem;
+      max-width: 66ch;
+    }
+
+    .section-kicker {
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head p {
+      color: var(--ink-muted);
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-pad {
+      padding: 1.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card p {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    .taxa-card img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      background: var(--surface-tint);
+      display: block;
+    }
+
+    .taxa-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      flex: 1;
+    }
+
+    .tag {
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .taxa-body ul {
+      margin-top: 0.25rem;
+      padding-left: 1.1rem;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+    }
+
+    .taxa-body li {
+      margin-bottom: 0.2rem;
+    }
+
+    /* Interactive Dealer Cards */
+    .dealer-card {
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .dealer-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+
+    .dealer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .city {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .verified {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: var(--primary-soft);
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .click-hint {
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: var(--primary);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* Countries Directory */
+    .country-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .country-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .country-item:hover {
+      background: var(--surface-tint);
+    }
+
+    .country-item strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .country-item span {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* Compliance Box */
+    .compliance-box {
+      background: var(--surface-tint);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.6rem;
+      color: var(--ink-muted);
+      font-size: 0.93rem;
+    }
+
+    .compliance-box strong {
+      color: var(--ink);
+    }
+
+    /* Modal Styles */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(19, 34, 38, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+      padding: 1rem;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      width: min(560px, 100%);
+      padding: 1.75rem;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      transform: translateY(15px);
+      transition: transform 0.25s ease;
+      position: relative;
+    }
+
+    .modal-overlay.active .modal-card {
+      transform: translateY(0);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.85rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      color: var(--ink);
+    }
+
+    .modal-header p {
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .close-modal {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--ink-muted);
+      line-height: 1;
+    }
+
+    .agent-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .agent-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .agent-info h4 {
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .agent-info span {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .agent-hash {
+      text-align: right;
+    }
+
+    .hash-badge {
+      font-family: monospace;
+      font-size: 0.78rem;
+      background: var(--surface-tint);
+      color: var(--primary-dark);
+      border: 1px solid rgba(15, 107, 99, 0.2);
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      font-weight: 600;
+      display: inline-block;
+    }
+
+    .verified-tick {
+      font-size: 0.72rem;
+      color: var(--primary);
+      display: block;
+      margin-top: 0.15rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ink);
+      color: #cbd8d5;
+      padding: 2.5rem 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span><strong>United States Headquarters:</strong> Reptix Venom &amp; Reptiles Global Research &amp; Sourcing</span>
+      <span>CITES &amp; Cold-Chain Verified Supply Network</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark">RV</span>
+        <span>Reptix Venom &amp; Reptiles <span>Global</span></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#purpose">Purpose</a>
+        <a href="#venom">Venom &amp; Species</a>
+        <a href="#dealers">Verified Dealers</a>
+        <a href="#countries">Countries</a>
+        <a class="nav-cta" href="#compliance">Compliance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">USA-Based Toxinology &amp; Procurement</span>
+          <h1>Researching and sourcing reptile and arthropod venoms worldwide.</h1>
+          <p>
+            Operating from the United States, our organization supports biomedical research,
+            antivenom reference work, and permitted international venom sourcing across snakes,
+            scorpions, spiders, and venomous lizards.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#venom">Explore Venom Taxa</a>
+            <a class="btn btn-outline" href="#dealers">View Regional Partners</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Organization summary">
+          <h2>Operations Snapshot</h2>
+          <div class="metrics">
+            <div class="metric">
+              <strong>USA HQ</strong>
+              <span>Primary coordination &amp; QA</span>
+            </div>
+            <div class="metric">
+              <strong>4 Taxa</strong>
+              <span>Snakes, scorpions, spiders, lizards</span>
+            </div>
+            <div class="metric">
+              <strong>9 Hubs</strong>
+              <span>Key regional dealer centers</span>
+            </div>
+            <div class="metric">
+              <strong>15 Nations</strong>
+              <span>Multinational partner network</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Main Purpose -->
+    <section id="purpose">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Our Mission</span>
+          <h2>Main Purpose of Our Work</h2>
+          <p>
+            Based in the United States, we connect permitted regional herpetological and arachnid
+            facilities with laboratories studying toxin mechanisms, therapeutics, and envenomation.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-pad">
+            <h3>Pharmacological &amp; Peptide Research</h3>
+            <p>
+              Supporting characterization of venom peptides, enzymes, and neuroactive compounds for
+              cardiovascular, neurological, and analgesic drug discovery.
+            </p>
+          </article>
+
+          <article class="card card-pad">
+            <h3>Regional Venom Sourcing</h3>
+            <p>
+              Coordinating documented, permit-backed sourcing of venom from priority reptiles and
+              arachnids where endemic species and regional expertise are concentrated.
+            </p>
+          </article>
+
+          <article class="card card-pad">
+            <h3>Quality &amp; Cold-Chain Integrity</h3>
+            <p>
+              Emphasizing species authentication, lyophilized stability, proper documentation, and
+              temperature-controlled transport across borders.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venom & Reptiles -->
+    <section id="venom">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Target Bio-Resources</span>
+          <h2>Venom Needed Across Reptiles &amp; Arthropods</h2>
+          <p>
+            Place your downloaded images in <code>snake.png</code>,
+            <code>scorpion.png</code>, <code>spider.png</code>, and
+            <code>lizard.png</code>.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card taxa-card">
+            <img src="snake.png" alt="Venomous snake head and scale detail" />
+            <div class="taxa-body">
+              <span class="tag">REPTILES · SNAKES VENOM</span>
+              <h3>Morelia Viridis High-Blue Python Snack</h3>
+              <p>Elapid and viperid venoms valued for neurotoxins, metalloproteinases, and PLA2 enzymes.</p>
+              <ul>
+                <li>Cobras (<em>Naja</em> spp.)</li>
+                <li>Vipers (<em>Daboia</em>, <em>Echis</em>, <em>Crotalus</em>)</li>
+                <li>Kraits &amp; pit vipers</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card taxa-card">
+            <img src="scorpion.png" alt="Scorpion showing tail and stinger" />
+            <div class="taxa-body">
+              <span class="tag">ARACHNIDS · SCORPIONS VENOM</span>
+              <h3>Black Scorpion</h3>
+              <p>Peptide-rich secretions targeting voltage-gated sodium, potassium, and calcium channels.</p>
+              <ul>
+                <li><em>Androctonus</em> &amp; <em>Leiurus</em> spp.</li>
+                <li><em>Hottentotta</em> spp.</li>
+                <li>Lyophilized &amp; fractionated samples</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card taxa-card">
+            <img src="spider.png" alt="Venomous spider specimen" />
+            <div class="taxa-body">
+              <span class="tag">ARACHNIDS · SPIDERS VENOM</span>
+              <h3>Big Black Giant Spider Tarantula</h3>
+              <p>Disulfide-rich knottin peptides and acylpolyamines studied in neurobiology and pest science.</p>
+              <ul>
+                <li>Widows (<em>Latrodectus</em> spp.)</li>
+                <li>Wandering &amp; funnel-web taxa</li>
+                <li>Verified voucher-linked lots</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card taxa-card">
+            <img src="lizard.png" alt="Venomous lizard with beaded scales" />
+            <div class="taxa-body">
+              <span class="tag">REPTILES · LIZARDS VENOM</span>
+              <h3>Gecko Leopard</h3>
+              <p>Helodermatid and anguimorph secretions containing exendin-like peptides and kallikreins.</p>
+              <ul>
+                <li>Gila monster (<em>Heloderma suspectum</em>)</li>
+                <li>Beaded lizard (<em>Heloderma horridum</em>)</li>
+                <li>Monitor / varanid research lines</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Dealers -->
+    <section id="dealers">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Regional Network</span>
+          <h2>Verified Dealers &amp; Regional Hubs</h2>
+          <p>
+            Click any partner card below to view the official permanent verified team members and authentication hash keys for that nation.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('USA')">
+            <div class="dealer-top">
+              <div>
+                <h3>USA Central Operations</h3>
+                <div class="city">United States (HQ)</div>
+              </div>
+              <span class="verified">HQ Hub</span>
+            </div>
+            <p>Primary US coordination, regulatory review, sample receiving, and research partnerships.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('Pakistan')">
+            <div class="dealer-top">
+              <div>
+                <h3>Pakistan's Official Partners</h3>
+                <div class="city">Pakistan (Karachi / Sindh)</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>Regional sourcing liaison for South Asian vipers, elapids, and arid-zone scorpions.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('India')">
+            <div class="dealer-top">
+              <div>
+                <h3>India Toxinology Supplier</h3>
+                <div class="city">India (Chennai)</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>Partner contact for Indian snake venoms and scorpion venom research materials.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('Iran')">
+            <div class="dealer-top">
+              <div>
+                <h3>Iran Bio-Sourcing Desk</h3>
+                <div class="city">Iran (Tehran)</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>Regional partner focused on Middle Eastern scorpion and viperid venom collections.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('Saudi Arabia')">
+            <div class="dealer-top">
+              <div>
+                <h3>Saudi Arabia Desert Hub</h3>
+                <div class="city">Saudi Arabia (Riyadh)</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>Arabian Peninsula partner covering desert scorpions and regional reptile venoms.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('Dubai (UAE)')">
+            <div class="dealer-top">
+              <div>
+                <h3>Dubai Logistics &amp; Trade Hub</h3>
+                <div class="city">Dubai, UAE</div>
+              </div>
+              <span class="verified">Logistics Hub</span>
+            </div>
+            <p>Middle East transit and cold-chain coordination hub connecting regional suppliers.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('Thailand')">
+            <div class="dealer-top">
+              <div>
+                <h3>Bangkok Regional Desk</h3>
+                <div class="city">Bangkok, Thailand</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>Southeast Asian hub coordinating cobra, pit viper, and regional herpetological sourcing.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('China')">
+            <div class="dealer-top">
+              <div>
+                <h3>China Research Supplier</h3>
+                <div class="city">China (Guangzhou / Kunming)</div>
+              </div>
+              <span class="verified">Verified Partner</span>
+            </div>
+            <p>East Asian partner supporting viper and arachnid venom peptide procurement.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+
+          <article class="card card-pad dealer-card" onclick="openAgentsModal('United Kingdom')">
+            <div class="dealer-top">
+              <div>
+                <h3>United Kingdom Partner</h3>
+                <div class="city">United Kingdom (London)</div>
+              </div>
+              <span class="verified">European Hub</span>
+            </div>
+            <p>UK and European research liaison for analytical testing and academic collaborations.</p>
+            <div class="click-hint">View Verified Agents &rarr;</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multinational Countries List -->
+    <section id="countries">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Multinational Footprint</span>
+          <h2>Partner Countries Directory</h2>
+          <p>Click any country to view its permanent verified national agents and hash codes.</p>
+        </div>
+
+        <div class="country-grid">
+          <div class="country-item" onclick="openAgentsModal('USA')"><strong>United States</strong><span>Global Headquarters</span></div>
+          <div class="country-item" onclick="openAgentsModal('Pakistan')"><strong>Pakistan</strong><span>South Asia Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('India')"><strong>India</strong><span>South Asia Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Iran')"><strong>Iran</strong><span>Middle East Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Saudi Arabia')"><strong>Saudi Arabia</strong><span>Middle East Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Dubai (UAE)')"><strong>Dubai (UAE)</strong><span>Logistics Hub</span></div>
+          <div class="country-item" onclick="openAgentsModal('Thailand')"><strong>Thailand (Bangkok)</strong><span>Southeast Asia Hub</span></div>
+          <div class="country-item" onclick="openAgentsModal('China')"><strong>China</strong><span>East Asia Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('United Kingdom')"><strong>United Kingdom</strong><span>Europe Hub</span></div>
+          <div class="country-item" onclick="openAgentsModal('Australia')"><strong>Australia</strong><span>Elapid &amp; Spider Taxa</span></div>
+          <div class="country-item" onclick="openAgentsModal('Brazil')"><strong>Brazil</strong><span>Neotropical Venoms</span></div>
+          <div class="country-item" onclick="openAgentsModal('South Africa')"><strong>South Africa</strong><span>Southern Africa Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Egypt')"><strong>Egypt</strong><span>North Africa Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Vietnam')"><strong>Vietnam</strong><span>Southeast Asia Partner</span></div>
+          <div class="country-item" onclick="openAgentsModal('Costa Rica')"><strong>Costa Rica</strong><span>Central America Partner</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compliance -->
+    <section id="compliance">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Permits &amp; Safety</span>
+          <h2>Regulatory Compliance &amp; Safety Notice</h2>
+        </div>
+        <div class="compliance-box">
+          <strong>Legal &amp; Safety Standard:</strong> Cross-border movement and research use of
+          venomous reptiles, arachnids, and venoms require valid national wildlife/health permits,
+          CITES compliance where applicable, and certified containment. Never capture or handle
+          venomous animals without proper licensing and safety training.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Agent Verification Modal -->
+  <div class="modal-overlay" id="agentModal" onclick="closeModalOnBg(event)">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalCountryTitle">Country Name</h3>
+          <p id="modalHubSub">Official Verified Team</p>
+        </div>
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+      </div>
+
+      <div style="margin-bottom: 1rem; font-size: 0.85rem; color: var(--ink-muted);">
+        <strong>Permanent Verified Agents:</strong> Certified by Reptix Venom &amp; Reptiles Global Quality Control &amp; CITES Registry.
+      </div>
+
+      <div class="agent-list" id="agentListContainer">
+        <!-- Dynamic Agent List Items -->
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Reptix Venom &amp; Reptiles Global</strong> — USA-Headquartered Venom Research &amp; Sourcing</div>
+      <div>Contact: reptixglobal@gmail.com
+</div>
+    </div>
+  </footer>
+
+  <script>
+    const permanentAgents = {
+      "Pakistan": [
+        { name: "Hamad Saeed Butt", role: "Chief Executive Agent", hash: "RV-PK-8091-2026" },
+        { name: "Asad Faroque", role: "Head of Bio-Extraction", hash: "RV-PK-4412-2026" },
+        { name: "Kamran Malik", role: "Senior Herpetologist", hash: "RV-PK-9103-2026" },
+        { name: "Muneeb Kamboh", role: "Regional Logistics Director", hash: "RV-PK-2384-2026" }
+      ],
+      "USA": [
+        { name: "Dr. Marcus Vance", role: "Global Operations Lead", hash: "RV-US-1001-2026" },
+        { name: "Sarah Sterling", role: "Chief Toxinologist", hash: "RV-US-1002-2026" },
+        { name: "David Wright", role: "USDA Compliance Officer", hash: "RV-US-1003-2026" },
+        { name: "Emily Thorne", role: "Head of Proteomics", hash: "RV-US-1004-2026" }
+      ],
+      "India": [
+        { name: "Prof. Vikram Sharma", role: "Senior Bio-Research Director", hash: "RV-IN-3011-2026" },
+        { name: "Karthik Patel", role: "Elapidae Venom Specialist", hash: "RV-IN-3012-2026" },
+        { name: "Ananya Iyer", role: "Quality Assurance Analyst", hash: "RV-IN-3013-2026" },
+        { name: "Rajesh Kulkarni", role: "Regional CITES Representative", hash: "RV-IN-3014-2026" }
+      ],
+      "Iran": [
+        { name: "Reza Hosseini", role: "Middle East Research Lead", hash: "RV-IR-5021-2026" },
+        { name: "Dr. Farhad Mohammadi", role: "Scorpion Venom Biochemist", hash: "RV-IR-5022-2026" },
+        { name: "Amir Parviz", role: "Extraction Facility Head", hash: "RV-IR-5023-2026" },
+        { name: "Nasrin Abbasi", role: "Compliance Inspector", hash: "RV-IR-5024-2026" }
+      ],
+      "Saudi Arabia": [
+        { name: "Fahad Al-Saud", role: "Regional Sourcing Director", hash: "RV-SA-7041-2026" },
+        { name: "Zaid Al-Ghamdi", role: "Desert Arachnid Specialist", hash: "RV-SA-7042-2026" },
+        { name: "Tariq Al-Zahrani", role: "Bio-Storage Manager", hash: "RV-SA-7043-2026" },
+        { name: "Omar Al-Otaibi", role: "Cold-Chain Logistics Officer", hash: "RV-SA-7044-2026" }
+      ],
+      "Dubai (UAE)": [
+        { name: "Hamdan Al-Maktoum", role: "GCC Transit Director", hash: "RV-AE-6031-2026" },
+        { name: "Rashid Al-Falasi", role: "Freezone Customs Liaison", hash: "RV-AE-6032-2026" },
+        { name: "Zubair Al-Mansoor", role: "Air-Cargo Cold-Chain Head", hash: "RV-AE-6033-2026" },
+        { name: "Fatima Al-Hashimi", role: "Regulatory Auditor", hash: "RV-AE-6034-2026" }
+      ],
+      "Thailand": [
+        { name: "Dr. Somchai Suwannarat", role: "Southeast Asia Lead", hash: "RV-TH-4051-2026" },
+        { name: "Narin Chaiyapol", role: "Cobra Venom Curator", hash: "RV-TH-4052-2026" },
+        { name: "Kanyanat Prasert", role: "Herpetology Researcher", hash: "RV-TH-4053-2026" },
+        { name: "Arun Rattana", role: "Export Logistics Manager", hash: "RV-TH-4054-2026" }
+      ],
+      "China": [
+        { name: "Chen Wei", role: "East Asia Toxinology Head", hash: "RV-CN-2061-2026" },
+        { name: "Dr. Lin Zhang", role: "Peptide Synthesis Lead", hash: "RV-CN-2062-2026" },
+        { name: "Huang Ming", role: "Pit Viper Venom Analyst", hash: "RV-CN-2063-2026" },
+        { name: "Liu Yang", role: "CITES Permit Director", hash: "RV-CN-2064-2026" }
+      ],
+      "United Kingdom": [
+        { name: "Dr. Alexander Ross", role: "European Research Liaison", hash: "RV-UK-9071-2026" },
+        { name: "Charlotte Bennett", role: "Mass Spectrometry Specialist", hash: "RV-UK-9072-2026" },
+        { name: "Oliver Davies", role: "Academic Partnerships Lead", hash: "RV-UK-9073-2026" },
+        { name: "Sophie Harrison", role: "Quality Compliance Officer", hash: "RV-UK-9074-2026" }
+      ],
+      "Australia": [
+        { name: "Dr. Lachlan Miller", role: "Oceania Venom Curator", hash: "RV-AU-1181-2026" },
+        { name: "Jack Thompson", role: "Funnel-Web Spider Specialist", hash: "RV-AU-1182-2026" },
+        { name: "Chloe O'Connor", role: "Bio-Safety Lead", hash: "RV-AU-1183-2026" },
+        { name: "Ethan Campbell", role: "Regional Export Officer", hash: "RV-AU-1184-2026" }
+      ],
+      "Brazil": [
+        { name: "Dr. Mateo Silva", role: "Neotropical Venom Lead", hash: "RV-BR-3391-2026" },
+        { name: "Gabriela Santos", role: "Bothrops Research Specialist", hash: "RV-BR-3392-2026" },
+        { name: "Lucas Ferreira", role: "Amazon Bio-Lab Manager", hash: "RV-BR-3393-2026" },
+        { name: "Beatriz Costa", role: "Wildlife Permits Officer", hash: "RV-BR-3394-2026" }
+      ],
+      "South Africa": [
+        { name: "Dr. Hendrik van der Merwe", role: "African Elapid Specialist", hash: "RV-ZA-5511-2026" },
+        { name: "Siyabonga Dlamini", role: "Field Bio-Sourcing Lead", hash: "RV-ZA-5512-2026" },
+        { name: "Johan Pretorius", role: "Quality Control Auditor", hash: "RV-ZA-5513-2026" },
+        { name: "Zuri Nkosi", role: "Export Operations Coordinator", hash: "RV-ZA-5514-2026" }
+      ],
+      "Egypt": [
+        { name: "Dr. Ahmed El-Sayed", role: "North Africa Herpetology Head", hash: "RV-EG-7721-2026" },
+        { name: "Mostafa Hassan", role: "Desert Viper Specialist", hash: "RV-EG-7722-2026" },
+        { name: "Nour Ibrahim", role: "Biochemical Analyst", hash: "RV-EG-7723-2026" },
+        { name: "Kareem Abdel-Rahman", role: "Permits Coordinator", hash: "RV-EG-7724-2026" }
+      ],
+      "Vietnam": [
+        { name: "Nguyen Van Minh", role: "Indochina Venom Curator", hash: "RV-VN-8831-2026" },
+        { name: "Le Thi Mai", role: "Bio-Extraction Specialist", hash: "RV-VN-8832-2026" },
+        { name: "Tran Duc Anh", role: "Quality Assurance Lead", hash: "RV-VN-8833-2026" },
+        { name: "Pham Hoang Nam", role: "Logistics Coordinator", hash: "RV-VN-8834-2026" }
+      ],
+      "Costa Rica": [
+        { name: "Dr. Carlos Vargas", role: "Central America Research Lead", hash: "RV-CR-9941-2026" },
+        { name: "Sofia Morales", role: "Viperidae Venom Analyst", hash: "RV-CR-9942-2026" },
+        { name: "Diego Jiménez", role: "Serpentarium Manager", hash: "RV-CR-9943-2026" },
+        { name: "Lucia Navarro", role: "CITES Compliance Specialist", hash: "RV-CR-9944-2026" }
+      ]
+    };
+
+    function openAgentsModal(countryKey) {
+      const countryData = permanentAgents[countryKey];
+      if (!countryData) return;
+
+      document.getElementById('modalCountryTitle').innerText = countryKey + ' Agent Verification';
+      document.getElementById('modalHubSub').innerText = 'Permanent Certified Officers';
+
+      const container = document.getElementById('agentListContainer');
+      container.innerHTML = '';
+
+      countryData.forEach(agent => {
+        const itemHtml = `
+          <div class="agent-item">
+            <div class="agent-info">
+              <h4>${agent.name}</h4>
+              <span>${agent.role}</span>
+            </div>
+            <div class="agent-hash">
+              <span class="hash-badge">${agent.hash}</span>
+              <span class="verified-tick">&#10004; Verified &amp; Active</span>
+            </div>
+          </div>
+        `;
+        container.innerHTML += itemHtml;
+      });
+
+      document.getElementById('agentModal').classList.add('active');
+    }
+
+    function closeModal() {
+      document.getElementById('agentModal').classList.remove('active');
+    }
+
+    function closeModalOnBg(event) {
+      if (event.target.id === 'agentModal') {
+        closeModal();
+      }
+    }
+  </script>
+</body>
+</html>
